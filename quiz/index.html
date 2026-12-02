@@ -100,17 +100,71 @@
       .result-actions .button{width:100%}
     }
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+    /* Visual treatment matched to Bridgette's supplied readiness-check reference */
+    :root{--navy:#10243f;--forest:#204c3d;--ivory:#f8f7f5;--paper:#fff;--gold:#bd8b36;--ink:#1d2e45;--muted:#53627a;--line:#dfe3e9;--soft-green:#edf3ee}
+    body{background:#f8f7f5;color:var(--ink);font-family:"Trebuchet MS",Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55}
+    .site-header{padding:12px 20px}
+    .site-header-inner{max-width:1040px;justify-content:flex-start}
+    .brand{display:flex;align-items:center;gap:10px;font-family:inherit;letter-spacing:0;text-decoration:none}
+    .brand-icon{width:32px;height:32px;border:1px solid rgba(189,139,54,.65);border-radius:10px;background:#173653;display:grid;place-items:center;flex:0 0 auto}
+    .brand-icon svg{width:20px;height:20px;fill:none;stroke:#d9a63e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .brand-copy{display:flex;flex-direction:column;line-height:1.15}
+    .brand-name{font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700}
+    .brand-subtitle{margin-top:4px;color:#d99a23;font-family:Arial,Helvetica,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    main{max-width:560px;padding:39px 18px 52px}
+    .hero{padding:32px 28px 25px;background:#fff;border:1px solid #e0e4eb;border-radius:15px;box-shadow:0 9px 28px rgba(16,36,63,.07)}
+    .hero>.eyebrow{display:none}
+    .hero-kicker{display:inline-flex;align-items:center;gap:7px;margin:0 0 17px;padding:4px 12px;border:1px solid #e8d3a9;border-radius:99px;background:#fbf5e9;color:#263a52;font-family:inherit;font-size:.72rem;line-height:1.35}
+    .hero-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+    h1{max-width:440px;margin:0 auto 11px;font-size:clamp(1.8rem,4.7vw,2.25rem);line-height:1.06;letter-spacing:-.025em}
+    .intro{max-width:455px;color:#465873;font-size:.98rem;line-height:1.5}
+    .pillars{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:440px;margin:23px auto 25px}
+    .pillar{flex-direction:row;gap:6px;padding:5px 10px;border-color:#e1e3e8;border-radius:99px;background:#faf9f7;color:#233951;font-size:.75rem;font-weight:600;white-space:nowrap}
+    .pillar svg{width:14px;height:14px;stroke:#bd8b36}
+    .button{border-radius:10px}
+    .button-primary{background:var(--navy);color:#fff}
+    #start-check{display:flex;width:max-content;max-width:100%;min-height:45px;margin:0 auto;padding:9px 24px}
+    .privacy-note{max-width:440px;margin:14px auto 0;font-size:.78rem;line-height:1.45}
+    .quiz-shell{margin:0 auto;background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
+    .quiz-meta{margin:0 0 3px;color:#243852;font-size:.78rem;font-weight:600}
+    #progress-label{color:var(--forest)}
+    .progress-track{height:6px;margin-bottom:15px;background:#dfe3e9}
+    .progress-bar{background:linear-gradient(90deg,var(--navy),var(--gold))}
+    .question-card{padding:25px 27px 22px;background:#fff;border:1px solid #dfe3e9;border-radius:13px;box-shadow:0 8px 22px rgba(16,36,63,.045)}
+    .step-label{display:table;margin:0 0 10px;padding:3px 9px;border:1px solid #e2e5e9;border-radius:99px;background:#faf9f7;color:#b07923;font-size:.63rem;letter-spacing:.06em}
+    .question-title{margin:0 0 17px;font-size:clamp(1.3rem,3.5vw,1.55rem);line-height:1.35;letter-spacing:-.01em}
+    .choice-list{gap:9px}
+    .choice{min-height:66px;padding:12px 14px;gap:11px;border-color:#dfe3e9;border-radius:11px;font-size:.86rem;line-height:1.45}
+    .choice-indicator{width:15px;height:15px;border-color:#b9c8d9}
+    .choice[aria-checked="true"] .choice-indicator:after{width:7px;height:7px}
+    .auto-note{margin:12px 0 0;text-align:center;color:#8a9bb2;font-size:.68rem}
+    .quiz-actions{margin-top:16px}
+    @media(max-width:620px){
+      .site-header{padding:11px 14px}
+      .brand-name{font-size:.91rem}
+      .brand-subtitle{font-size:.54rem;letter-spacing:.1em}
+      main{padding:24px 14px 40px}
+      .hero{padding:26px 18px 21px}
+      .pillars{gap:7px;margin:19px auto 21px}
+      .pillar{padding:5px 9px;font-size:.69rem}
+      .question-card{padding:21px 17px 19px}
+      .choice{min-height:62px;padding:11px 12px}
+    }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a class="brand" href="/">Bridge the Wealth Financial Services</a>
-      <nav class="top-links" aria-label="Main navigation">
-        <a href="/">Home</a>
-        <a href="/legacy-plans/">Legacy &amp; Wealth Plans</a>
-        <a href="/contact/">Contact Us</a>
-      </nav>
+      <a class="brand" href="/" aria-label="Bridge the Wealth Financial Services home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M4 23h24M7 22c1.5-7 5-11 9-11s7.5 4 9 11M12 21v-4m8 4v-4M5 26h22"/></svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">Bridge the Wealth Financial Services</span>
+          <span class="brand-subtitle">Household Protection &amp; Business Continuity</span>
+        </span>
+      </a>
     </div>
   </header>
   <main>
@@ -132,6 +186,7 @@
       <div id="question-screen">
         <div class="quiz-meta"><span id="question-count">Question 1 of 5</span><span id="progress-label">20%</span></div>
         <div class="progress-track" role="progressbar" id="progress-track" aria-label="Readiness check progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><div class="progress-bar" id="progress-bar"></div></div>
+        <div class="question-card">
         <p class="step-label" id="step-label">Step 1 • Primary Focus</p>
         <h2 class="question-title" id="question-title" tabindex="-1"></h2>
         <div class="choice-list" id="choice-list" role="radiogroup" aria-labelledby="question-title"></div>
@@ -139,6 +194,7 @@
         <div class="quiz-actions">
           <button class="button button-quiet" type="button" id="back-button">← Back</button>
           <span aria-hidden="true"></span>
+        </div>
         </div>
       </div>
 
