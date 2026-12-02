@@ -192,7 +192,7 @@
         <div class="choice-list" id="choice-list" role="radiogroup" aria-labelledby="question-title"></div>
         <p class="auto-note">Select an option to advance automatically</p>
         <div class="quiz-actions">
-          <button class="button button-quiet" type="button" id="back-button">← Back</button>
+          <button class="button button-quiet" type="button" id="back-button">← Previous</button>
           <span aria-hidden="true"></span>
         </div>
         </div>
@@ -238,7 +238,7 @@
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
           <div class="quiz-actions">
-            <button class="button button-quiet" type="button" id="back-to-question">← Back to Question 5</button>
+            <button class="button button-quiet" type="button" id="back-to-question">← Previous</button>
             <span aria-hidden="true"></span>
           </div>
         </div>
@@ -300,6 +300,7 @@
     ];
     const labels=["Primary Focus","Planning Timeline","Current Setup","Potential Blind Spot","Preferred Pace"];
     const answers=[];
+    const intro=document.getElementById("readiness-intro");
     const panel=document.getElementById("quiz-panel");
     const questionScreen=document.getElementById("question-screen");
     const contactScreen=document.getElementById("contact-screen");
@@ -346,10 +347,11 @@
         choiceList.appendChild(button);
       });
       if(Number.isInteger(answers[current]))choiceList.children[answers[current]].setAttribute("aria-checked","true");
-      document.getElementById("back-button").disabled=current===0;
-      document.getElementById("back-button").style.display=current===0?"none":"inline-flex";
+      document.getElementById("back-button").disabled=false;
+      document.getElementById("back-button").style.display="inline-flex";
     }
     document.getElementById("start-check").addEventListener("click",()=>{
+      intro.hidden=true;
       panel.hidden=false;
       renderQuestion();
       panel.scrollIntoView({behavior:"smooth",block:"start"});
@@ -357,6 +359,12 @@
     });
     document.getElementById("back-button").addEventListener("click",()=>{
       if(current>0){current--;renderQuestion();questionTitle.focus();}
+      else{
+        panel.hidden=true;
+        intro.hidden=false;
+        intro.scrollIntoView({behavior:"smooth",block:"start"});
+        document.getElementById("start-check").focus();
+      }
     });
     document.getElementById("back-to-question").addEventListener("click",()=>{
       contactScreen.hidden=true;questionScreen.hidden=false;current=4;renderQuestion();questionTitle.focus();
