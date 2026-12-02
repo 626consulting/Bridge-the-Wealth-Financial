@@ -105,19 +105,19 @@
     :root{--navy:#10243f;--forest:#204c3d;--ivory:#f8f7f5;--paper:#fff;--gold:#bd8b36;--ink:#1d2e45;--muted:#53627a;--line:#dfe3e9;--soft-green:#edf3ee}
     body{background:#f8f7f5;color:var(--ink);font-family:"Trebuchet MS",Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55}
     .site-header{padding:12px 20px}
-    .site-header-inner{max-width:1040px;justify-content:flex-start}
+    .site-header-inner{max-width:520px;justify-content:flex-start}
     .brand{display:flex;align-items:center;gap:10px;font-family:inherit;letter-spacing:0;text-decoration:none}
     .brand-icon{width:32px;height:32px;border:1px solid rgba(189,139,54,.65);border-radius:10px;background:#173653;display:grid;place-items:center;flex:0 0 auto}
     .brand-icon svg{width:20px;height:20px;fill:none;stroke:#d9a63e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
     .brand-copy{display:flex;flex-direction:column;line-height:1.15}
     .brand-name{font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700}
     .brand-subtitle{margin-top:4px;color:#d99a23;font-family:Arial,Helvetica,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-    main{max-width:560px;padding:39px 18px 52px}
+    main{max-width:544px;padding:39px 18px 52px}
     .hero{padding:32px 28px 25px;background:#fff;border:1px solid #e0e4eb;border-radius:15px;box-shadow:0 9px 28px rgba(16,36,63,.07)}
     .hero>.eyebrow{display:none}
     .hero-kicker{display:inline-flex;align-items:center;gap:7px;margin:0 0 17px;padding:4px 12px;border:1px solid #e8d3a9;border-radius:99px;background:#fbf5e9;color:#263a52;font-family:inherit;font-size:.72rem;line-height:1.35}
     .hero-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
-    h1{max-width:440px;margin:0 auto 11px;font-size:clamp(1.8rem,4.7vw,2.25rem);line-height:1.06;letter-spacing:-.025em}
+    h1{max-width:440px;margin:0 auto 11px;font-size:clamp(1.8rem,4.2vw,2.1rem);line-height:1.06;letter-spacing:-.025em}
     .intro{max-width:455px;color:#465873;font-size:.98rem;line-height:1.5}
     .pillars{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:440px;margin:23px auto 25px}
     .pillar{flex-direction:row;gap:6px;padding:5px 10px;border-color:#e1e3e8;border-radius:99px;background:#faf9f7;color:#233951;font-size:.75rem;font-weight:600;white-space:nowrap}
@@ -126,7 +126,7 @@
     .button-primary{background:var(--navy);color:#fff}
     #start-check{display:flex;width:max-content;max-width:100%;min-height:45px;margin:0 auto;padding:9px 24px}
     .privacy-note{max-width:440px;margin:14px auto 0;font-size:.78rem;line-height:1.45}
-    .quiz-shell{margin:0 auto;background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
+    .quiz-shell{max-width:475px;margin:0 auto;background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
     .quiz-meta{margin:0 0 3px;color:#243852;font-size:.78rem;font-weight:600}
     #progress-label{color:var(--forest)}
     .progress-track{height:6px;margin-bottom:15px;background:#dfe3e9}
@@ -347,7 +347,7 @@
       });
       if(Number.isInteger(answers[current]))choiceList.children[answers[current]].setAttribute("aria-checked","true");
       document.getElementById("back-button").disabled=current===0;
-      document.getElementById("back-button").style.visibility=current===0?"hidden":"visible";
+      document.getElementById("back-button").style.display=current===0?"none":"inline-flex";
     }
     document.getElementById("start-check").addEventListener("click",()=>{
       panel.hidden=false;
