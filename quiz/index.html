@@ -9,222 +9,366 @@
 </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Answer a few questions to find a Bridge the Wealth legacy strategy to learn more about. This educational quiz does not provide financial advice.">
-  <meta name="theme-color" content="#142b3a">
-  <title>Tax-Free Legacy Quiz | Bridge the Wealth</title>
+  <meta name="google-site-verification" content="B66sFWLHqtYm7MMBG0DUgdOJ4bRsYANE7yZPlLoljVg">
+  <meta name="theme-color" content="#102b3a">
+  <meta name="description" content="A five-question educational readiness check covering household protection, business continuity, and generational legacy planning.">
+  <link rel="canonical" href="https://bridgethewealthfinancialservices.com/quiz/">
+  <title>Household &amp; Business Readiness Check | Bridge the Wealth</title>
   <style>
-    :root{color-scheme:light;--navy:#142b3a;--forest:#214b3d;--ivory:#f6f2e9;--paper:#fffdf8;--gold:#b58b3b;--ink:#20343b;--muted:#52646a;--line:#d9d4c8}
+    :root{color-scheme:light;--navy:#102b3a;--forest:#204c3d;--ivory:#f6f2e9;--paper:#fffdf9;--gold:#b6924b;--ink:#20343c;--muted:#58666a;--line:#d9d3c7;--soft-green:#edf3ee}
     *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
     body{margin:0;background:var(--ivory);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}
     a{color:inherit}
-    .site-header{background:var(--navy);color:#fff;padding:16px 24px}
+    button,input{font:inherit}
+    .site-header{background:var(--navy);color:#fff;padding:15px 22px}
     .site-header-inner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-family:Georgia,serif;font-size:1.2rem;font-weight:700;letter-spacing:.02em;text-decoration:none}
-    .top-links{display:flex;gap:20px;align-items:center;font-size:.95rem}
-    .top-links a{text-decoration:none;color:#f7f3e8}
+    .brand{font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;font-weight:700;letter-spacing:.02em;text-decoration:none}
+    .top-links{display:flex;gap:20px;align-items:center;font-size:.94rem}
+    .top-links a{color:#f7f3e8;text-decoration:none}
     .top-links a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-    main{max-width:860px;margin:0 auto;padding:clamp(32px,7vw,76px) 20px 72px}
-    .eyebrow{margin:0 0 10px;color:#8b6b2d;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700}
+    main{max-width:900px;margin:0 auto;padding:clamp(32px,6vw,68px) 20px 64px}
+    .hero{text-align:center}
+    .eyebrow{margin:0 0 10px;color:#8b6b2e;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700}
     h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
-    h1{font-size:clamp(2rem,5vw,3.35rem);color:var(--navy);margin:0 0 14px}
-    .intro{max-width:680px;color:var(--muted);font-size:1.08rem;margin:0}
-    .quiz-shell{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 48px rgba(20,43,58,.09)}
-    .quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px;color:var(--muted);font-size:.92rem;font-weight:700}
-    .progress-track{height:8px;border-radius:99px;background:#e7e2d6;overflow:hidden;margin-bottom:30px}
-    .progress-bar{height:100%;width:25%;background:linear-gradient(90deg,var(--forest),var(--gold));border-radius:inherit;transition:width .25s ease}
-    fieldset{border:0;padding:0;margin:0;min-width:0}
-    legend{font-family:Georgia,serif;font-size:clamp(1.35rem,3vw,1.75rem);line-height:1.3;font-weight:700;color:var(--navy);margin:0 0 20px;padding:0}
-    .choices{display:grid;gap:12px}
-    .choice{display:flex;align-items:flex-start;gap:13px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
-    .choice:hover{border-color:var(--gold);background:#fffdf7}
-    .choice:has(input:checked){border-color:var(--forest);background:#eef4ef;box-shadow:0 0 0 2px rgba(33,75,61,.12)}
-    .choice input{width:19px;height:19px;flex:0 0 auto;margin:3px 0 0;accent-color:var(--forest)}
-    .choice span{font-size:1rem}
-    .quiz-error{margin:14px 0 0;color:#9c342b;font-weight:700}
-    .quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:26px}
-    .button{min-height:48px;border:1px solid transparent;border-radius:999px;padding:11px 22px;font:inherit;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .15s,filter .15s}
-    .button:hover{filter:brightness(1.05);transform:translateY(-1px)}
+    h1{font-size:clamp(2rem,5vw,3.25rem);color:var(--navy);margin:0 auto 14px;max-width:800px}
+    .hero-kicker{margin:0 0 12px;color:var(--forest);font-family:Georgia,serif;font-size:clamp(1.1rem,2.6vw,1.4rem)}
+    .intro{max-width:735px;margin:0 auto;color:var(--muted);font-size:1.06rem}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:770px;margin:28px auto}
+    .pillar{display:flex;flex-direction:column;align-items:center;gap:8px;padding:15px 12px;border:1px solid rgba(182,146,75,.36);border-radius:14px;background:rgba(255,253,249,.76);color:var(--forest);font-size:.92rem;font-weight:700}
+    .pillar svg{width:25px;height:25px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .button{min-height:50px;border:1px solid transparent;border-radius:999px;padding:11px 23px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:transform .15s,filter .15s}
+    .button:hover{filter:brightness(1.04);transform:translateY(-1px)}
     .button:focus-visible,.top-links a:focus-visible,.brand:focus-visible{outline:3px solid #d6b663;outline-offset:3px}
     .button-primary{background:var(--forest);color:#fff}
-    .button-gold{background:var(--gold);color:#182f35}
+    .button-gold{background:var(--gold);color:#172f37}
     .button-quiet{background:transparent;color:var(--forest);border-color:var(--line)}
-    .result-card{border:1px solid rgba(181,139,59,.45);background:linear-gradient(135deg,#f7f2e6,#fff);border-radius:18px;padding:clamp(20px,4vw,32px)}
-    .result-card h2{margin:0 0 12px;color:var(--navy);font-size:clamp(1.5rem,3vw,2.1rem)}
-    .result-card p{color:var(--muted)}
-    .result-focus{margin:20px 0;padding:16px 18px;border-left:4px solid var(--gold);background:rgba(255,255,255,.76);color:var(--ink)}
+    .privacy-note{margin:16px auto 0;max-width:680px;color:var(--muted);font-size:.91rem}
+    .quiz-shell{margin:34px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 48px rgba(16,43,58,.09)}
+    .quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 9px;color:var(--muted);font-size:.93rem;font-weight:700}
+    .step-label{margin:25px 0 8px;color:#8b6b2e;text-transform:uppercase;letter-spacing:.1em;font-size:.78rem;font-weight:700}
+    .question-title{margin:0 0 22px;color:var(--navy);font-size:clamp(1.4rem,3.5vw,2rem)}
+    .progress-track{height:8px;border-radius:99px;background:#e6e1d6;overflow:hidden}
+    .progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--forest),var(--gold));border-radius:inherit;transition:width .24s ease}
+    .choice-list{display:grid;gap:12px}
+    .choice{width:100%;min-height:60px;padding:15px 17px;text-align:left;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:14px;display:flex;align-items:center;gap:14px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
+    .choice:hover{border-color:var(--gold);background:#fffdf7}
+    .choice[aria-checked="true"]{border-color:var(--forest);background:var(--soft-green);box-shadow:0 0 0 2px rgba(32,76,61,.11)}
+    .choice-indicator{width:20px;height:20px;flex:0 0 auto;border:1.5px solid #8b9a91;border-radius:50%;display:grid;place-items:center}
+    .choice[aria-checked="true"] .choice-indicator:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--forest)}
+    .auto-note{margin:14px 0 0;color:var(--muted);font-size:.9rem}
+    .quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:25px}
+    .form-card{border:1px solid rgba(182,146,75,.4);background:linear-gradient(140deg,#faf6ed,#fff);border-radius:18px;padding:clamp(20px,4vw,34px)}
+    .form-card h2{margin:0 0 10px;color:var(--navy);font-size:clamp(1.45rem,3.5vw,2rem)}
+    .form-card>p{margin:0 0 22px;color:var(--muted)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .field label{display:block;margin:0 0 7px;color:var(--navy);font-weight:700}
+    .field input{width:100%;min-height:48px;padding:10px 12px;border:1px solid #bfc5c0;border-radius:9px;background:#fff;color:var(--ink)}
+    .field input:focus{outline:3px solid rgba(182,146,75,.28);border-color:var(--forest)}
+    .field.full{grid-column:1/-1}
+    .consents{display:grid;gap:14px;margin:22px 0}
+    .consent{display:flex;align-items:flex-start;gap:11px;color:var(--ink);font-size:.94rem}
+    .consent input{width:18px;height:18px;flex:0 0 auto;margin:4px 0 0;accent-color:var(--forest)}
+    .consent strong{color:#9b372f}
+    .form-error{margin:14px 0 0;color:#98352f;font-weight:700}
+    .form-status{margin:16px 0 0;color:var(--forest);font-weight:700}
+    .result-card{border:1px solid rgba(182,146,75,.45);background:linear-gradient(135deg,#f8f3e8,#fff);border-radius:18px;padding:clamp(22px,4vw,36px)}
+    .result-card h2{margin:0 0 10px;color:var(--navy);font-size:clamp(1.55rem,3.5vw,2.1rem)}
+    .result-intro{color:var(--muted);margin:0 0 22px}
+    .snapshot-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .snapshot-item{padding:15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.82)}
+    .snapshot-item h3{font-family:Arial,Helvetica,sans-serif;font-size:.83rem;text-transform:uppercase;letter-spacing:.07em;color:var(--forest);margin:0 0 5px}
+    .snapshot-item p{margin:0;color:var(--ink)}
+    .discussion-prompt{margin:18px 0 0;padding:16px 18px;border-left:4px solid var(--gold);background:#fff;color:var(--ink)}
     .result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-    .disclosure{margin:24px 0 0;color:#5e696b;font-size:.88rem}
-    .privacy-note{margin:20px 0 0;color:var(--muted);font-size:.9rem}
+    .educational-notice{margin:24px 0 0;color:#5e696b;font-size:.88rem;line-height:1.55}
     .site-footer{background:var(--navy);color:#f5f1e8;padding:22px;text-align:center;font-size:.9rem}
     .site-footer a{color:#f5f1e8;text-underline-offset:3px}
     [hidden]{display:none!important}
-    @media(max-width:620px){.site-header{padding:14px 18px}.site-header-inner{align-items:flex-start;flex-direction:column;gap:8px}.top-links{gap:15px;flex-wrap:wrap;font-size:.9rem}.quiz-shell{border-radius:17px}.quiz-actions{align-items:stretch}.quiz-actions .button{flex:1}.result-actions .button{width:100%}}
+    @media(max-width:620px){
+      .site-header{padding:14px 17px}
+      .site-header-inner{align-items:flex-start;flex-direction:column;gap:8px}
+      .top-links{gap:14px;flex-wrap:wrap;font-size:.9rem}
+      .pillars{gap:8px;margin:23px auto}
+      .pillar{padding:12px 6px;font-size:.79rem}
+      .pillar svg{width:22px;height:22px}
+      .quiz-shell{border-radius:17px}
+      .form-grid,.snapshot-grid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}
+      .quiz-actions{align-items:stretch}
+      .quiz-actions .button{flex:1}
+      .result-actions .button{width:100%}
+    }
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a class="brand" href="/">Bridge the Wealth</a>
+      <a class="brand" href="/">Bridge the Wealth Financial Services</a>
       <nav class="top-links" aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/legacy-plans/">Legacy &amp; Wealth Plans</a>
-        <a href="/book/">Book a Consultation</a>
+        <a href="/contact/">Contact Us</a>
       </nav>
     </div>
   </header>
   <main>
-    <p class="eyebrow">A quick educational guide</p>
-    <h1>Tax-Free Legacy Quiz</h1>
-    <p class="intro">Answer four questions to find a strategy area to explore next. Your result is a conversation starter, not a personal recommendation.</p>
-    <section class="quiz-shell" aria-label="Tax-Free Legacy Quiz">
-      <div id="quiz-stage">
-        <div class="quiz-meta"><span id="question-count">Question 1 of 4</span><span>About 1 minute</span></div>
-        <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"><div class="progress-bar" id="progress-bar"></div></div>
-        <form id="quiz-form">
-          <fieldset>
-            <legend id="question-title"></legend>
-            <div class="choices" id="choices"></div>
-          </fieldset>
-          <p class="quiz-error" id="quiz-error" role="alert" hidden>Please choose an answer to continue.</p>
-          <div class="quiz-actions">
-            <button class="button button-quiet" type="button" id="back-button" hidden>Back</button>
-            <button class="button button-primary" type="button" id="next-button">Next</button>
-          </div>
-        </form>
-        <p class="privacy-note">Your answers stay in this browser and are not saved or sent to us.</p>
+    <section class="hero" id="readiness-intro">
+      <p class="eyebrow">Household Protection &amp; Business Continuity</p>
+      <p class="hero-kicker">Educational Readiness Check · ~60 Seconds</p>
+      <h1>How Well Protected Are Your Household &amp; Business?</h1>
+      <p class="intro">Explore household income protection, family legacy readiness, and business continuity in a few quick questions—designed to help you spot blind spots and plan with calm clarity.</p>
+      <div class="pillars" aria-label="Readiness areas">
+        <div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19.5z"/><path d="M9 21v-7h6v7M7 10h.01M17 10h.01"/></svg><span>Household &amp; Family Protection</span></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V6l8-3v18M12 9h8v12M2 21h20"/><path d="M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></svg><span>Business Continuity</span></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20c0-8 4-14 9-17 5 3 9 9 9 17"/><path d="M8 20c0-4 2-7 4-9 2 2 4 5 4 9M12 11V3"/></svg><span>Generational Legacy</span></div>
       </div>
-      <section id="quiz-result" aria-live="polite" hidden></section>
+      <button class="button button-primary" id="start-check" type="button">Start 60-Second Readiness Check →</button>
+      <p class="privacy-note">For educational purposes only. Your privacy matters—we never ask for Social Security numbers, account numbers, or sensitive health details.</p>
     </section>
-    <p class="disclosure">Educational information only. The quiz does not determine eligibility or suitability and does not provide financial, tax, legal, or insurance advice. Policy costs, performance, access, benefits, and tax treatment depend on the contract, funding, applicable law, and individual circumstances. No outcome is guaranteed.</p>
+
+    <section class="quiz-shell" id="quiz-panel" aria-label="Household and business readiness questions" hidden>
+      <div id="question-screen">
+        <div class="quiz-meta"><span id="question-count">Question 1 of 5</span><span id="progress-label">20%</span></div>
+        <div class="progress-track" role="progressbar" id="progress-track" aria-label="Readiness check progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><div class="progress-bar" id="progress-bar"></div></div>
+        <p class="step-label" id="step-label">Step 1 • Primary Focus</p>
+        <h2 class="question-title" id="question-title" tabindex="-1"></h2>
+        <div class="choice-list" id="choice-list" role="radiogroup" aria-labelledby="question-title"></div>
+        <p class="auto-note">Select an option to advance automatically</p>
+        <div class="quiz-actions">
+          <button class="button button-quiet" type="button" id="back-button">← Back</button>
+          <span aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <section id="contact-screen" hidden aria-labelledby="contact-title">
+        <p class="eyebrow">Questions Complete</p>
+        <div class="progress-track" role="progressbar" aria-label="Readiness check progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="progress-bar" style="width:100%"></div></div>
+        <div class="form-card" style="margin-top:25px">
+          <h2 id="contact-title">Your Readiness Snapshot is ready to view.</h2>
+          <p>Enter your contact details below to unlock your personalized Readiness Snapshot and send a copy to Bridge the Wealth Financial Services.</p>
+          <form id="readiness-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="09252574-bba9-40a6-b73d-762ccb94ab31">
+            <input type="hidden" name="subject" value="Bridge the Wealth - Household & Business Readiness Check">
+            <input type="hidden" name="from_name" value="Bridge the Wealth Financial Services Website">
+            <input type="hidden" name="readiness_summary" id="readiness-summary" value="">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+            <div class="form-grid">
+              <div class="field">
+                <label for="full-name">Full Name <strong>*</strong></label>
+                <input id="full-name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email-address">Email Address <strong>*</strong></label>
+                <input id="email-address" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field full">
+                <label for="phone-number">Phone Number <span>(optional)</span></label>
+                <input id="phone-number" name="phone" type="tel" autocomplete="tel">
+              </div>
+            </div>
+            <div class="consents">
+              <label class="consent" for="email-consent">
+                <input id="email-consent" type="checkbox" name="email_consent" value="Yes" required>
+                <span>Yes, send my Readiness Snapshot and educational household &amp; business continuity updates from Bridge the Wealth Financial Services. I can unsubscribe at any time. <strong>*</strong></span>
+              </label>
+              <label class="consent" for="sms-consent">
+                <input id="sms-consent" type="checkbox" name="sms_consent" value="Yes">
+                <span><strong>Optional:</strong> I agree to receive occasional educational text messages or scheduling reminders from Bridge the Wealth Financial Services. Message and data rates may apply. Reply STOP to opt out.</span>
+              </label>
+            </div>
+            <button class="button button-gold" id="submit-button" type="submit">Unlock My Readiness Snapshot →</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="quiz-actions">
+            <button class="button button-quiet" type="button" id="back-to-question">← Back to Question 5</button>
+            <span aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="result-screen" hidden aria-labelledby="result-title" aria-live="polite">
+        <div class="result-card">
+          <p class="eyebrow">Questions Complete</p>
+          <h2 id="result-title" tabindex="-1">Your Readiness Snapshot</h2>
+          <p class="result-intro" id="result-intro"></p>
+          <div class="snapshot-grid" id="snapshot-grid"></div>
+          <div class="discussion-prompt" id="discussion-prompt"></div>
+          <p class="educational-notice">This snapshot is a general educational summary of the choices you selected. It does not assess coverage, determine suitability, or recommend a product or course of action.</p>
+          <div class="result-actions">
+            <a class="button button-primary" href="/book/">Book a Conversation</a>
+            <a class="button button-quiet" href="/legacy-plans/">Explore Legacy &amp; Wealth Plans</a>
+          </div>
+          <button class="button button-quiet" type="button" id="retake-button" style="margin-top:14px">Retake the Readiness Check</button>
+        </div>
+      </section>
+    </section>
+
+    <p class="educational-notice"><strong>Educational Notice:</strong> This readiness check and its summary notes are provided for educational and informational purposes only and do not constitute individualized financial, tax, legal, or investment advice. Any protection or planning topics discussed are general in nature, subject to individual circumstances and eligibility, and do not guarantee specific financial outcomes. Please consult appropriate qualified professionals regarding your personal situation.</p>
   </main>
-  <footer class="site-footer">Bridge the Wealth Financial Services · <a href="/contact/">Contact Us</a></footer>
-  <noscript><p style="padding:20px;text-align:center">Please enable JavaScript to take this quiz.</p></noscript>
+  <footer class="site-footer">© 2026 Bridge the Wealth Financial Services. All rights reserved.</footer>
+  <noscript><p style="padding:20px;text-align:center">Please enable JavaScript to take this readiness check.</p></noscript>
   <script>
     const questions = [
-      { title: "Who are you planning for?", options: [
-        ["baby","A child in my family"],
-        ["grandparent","A grandchild or the next generation"],
-        ["private","My own retirement or private wealth goals"],
-        ["business","A business, executive, or succession plan"],
-        ["mixed","I am exploring more than one area"]
+      { step:"Primary Focus", title:"Which area feels most important to strengthen right now?", options:[
+        "Protecting my household income and family stability if something unexpected happens",
+        "Keeping my business running smoothly and protecting partners or key team members",
+        "Coordinating protection across both my home life and my business",
+        "Building a clear legacy plan for children, grandchildren, or long-term goals"
       ]},
-      { title: "What would you most like to explore?", options: [
-        ["baby","Protection and long-term flexibility for a child"],
-        ["grandparent","Passing wealth to family in a tax-aware way"],
-        ["private","Potential policy value and access in retirement"],
-        ["business","Executive bonus, buy-sell, or estate liquidity planning"],
-        ["mixed","I am not sure yet"]
+      { step:"Planning Timeline", title:"What is your realistic timeframe for reviewing or updating your plan?", options:[
+        "Within the next 30 days",
+        "Within 1 to 3 months",
+        "Within 3 to 6 months",
+        "Just exploring educational ideas for now"
       ]},
-      { title: "What kind of funding approach are you curious about?", options: [
-        ["monthly","Steady monthly contributions"],
-        ["grandparent","A lump-sum or short-pay transfer"],
-        ["private","Repositioning savings or taxable assets"],
-        ["business","A business-funded protection strategy"],
-        ["mixed","I am still comparing approaches"]
+      { step:"Current Setup", title:"How organized is your current household and business protection setup?", options:[
+        "Reviewed regularly and coordinated with family or business plans",
+        "Have some coverage or accounts in place, but haven’t reviewed them recently",
+        "Recently had a life or business shift (new child, marriage, growth, or transition)",
+        "Just getting started and looking for plain-language clarity"
       ]},
-      { title: "What would you like explained first?", options: [
-        ["costs","How policy costs and charges affect values"],
-        ["taxes","How tax treatment depends on policy terms and funding"],
-        ["access","How policy loans or withdrawals work and their risks"],
-        ["ownership","How ownership, beneficiaries, or trusts affect a legacy"],
-        ["compare","How these ideas compare with savings and retirement accounts"]
+      { step:"Potential Blind Spots", title:"Which potential blind spot are you most curious about?", options:[
+        "How quickly household expenses or debts would be covered without a primary income",
+        "What happens to business operations, leadership, or ownership if a key person is unavailable",
+        "Whether retirement, savings, and protection pieces overlap or leave gaps",
+        "How loved ones would navigate key documents and decisions in an emergency"
+      ]},
+      { step:"Preferred Pace", title:"What kind of educational next step feels most comfortable for you?", options:[
+        "Walking through specific household or business options on a brief call",
+        "Getting clear questions to ask before making changes",
+        "Reviewing a short checklist on my own first",
+        "Simply learning how these topics fit together over time"
       ]}
     ];
-    const results = {
-      baby: {
-        eyebrow:"A family plan to explore",
-        title:"The Million Dollar Baby Plan",
-        text:"Your answers point toward learning about a child-focused plan. Explore how protection, policy costs, funding choices, and long-term flexibility fit together, and compare them with dedicated education and savings options.",
-        link:"/baby/", linkText:"Explore the Baby Plan"
-      },
-      grandparent: {
-        eyebrow:"A legacy transfer topic to explore",
-        title:"Legacy & Wealth Plans",
-        text:"Your answers point toward learning about family wealth transfer. A conversation can cover ownership, beneficiaries, funding timelines, policy costs, and coordination with estate and tax professionals.",
-        link:"/legacy-plans/", linkText:"Explore Legacy & Wealth Plans"
-      },
-      private: {
-        eyebrow:"A retirement topic to explore",
-        title:"IUL Growth Explorer",
-        text:"Your answers point toward learning about indexed universal life and how policy design, charges, index-crediting rules, funding, loans, and lapse risk affect possible outcomes. An educational estimate is not a policy illustration.",
-        link:"/iul/", linkText:"Explore the IUL Growth Explorer"
-      },
-      business: {
-        eyebrow:"A business planning topic to explore",
-        title:"For CPAs & Advisors",
-        text:"Your answers point toward learning about business protection topics such as executive bonus strategies, buy-sell funding, or estate liquidity. These plans need review with qualified tax, legal, and insurance professionals.",
-        link:"/education/", linkText:"Explore the CPA & Advisor page"
-      },
-      mixed: {
-        eyebrow:"A good place to start",
-        title:"Let's talk through your goals",
-        text:"Your answers cover more than one planning area. A conversation can help you compare the questions to ask and the trade-offs to understand before exploring a specific strategy.",
-        link:"/book/", linkText:"Book a Conversation"
-      }
-    };
-    const focusLabels={costs:"policy costs and charges",taxes:"tax treatment",access:"policy access and its risks",ownership:"ownership, beneficiaries, or trusts",compare:"how the approaches compare"};
-    const form=document.getElementById("quiz-form");
-    const title=document.getElementById("question-title");
-    const choices=document.getElementById("choices");
-    const count=document.getElementById("question-count");
-    const progress=document.querySelector(".progress-track");
-    const bar=document.getElementById("progress-bar");
-    const error=document.getElementById("quiz-error");
-    const next=document.getElementById("next-button");
-    const back=document.getElementById("back-button");
-    let step=0;
+    const labels=["Primary Focus","Planning Timeline","Current Setup","Potential Blind Spot","Preferred Pace"];
     const answers=[];
-    function render(){
-      const q=questions[step];
-      count.textContent="Question "+(step+1)+" of "+questions.length;
-      progress.setAttribute("aria-valuenow",String(step+1));
-      bar.style.width=(((step+1)/questions.length)*100)+"%";
-      title.textContent=q.title;
-      choices.innerHTML=q.options.map(([value,label])=>'<label class="choice"><input type="radio" name="answer" value="'+value+'"><span>'+label+'</span></label>').join("");
-      if(answers[step]){
-        const checked=choices.querySelector('input[value="'+answers[step]+'"]');
-        if(checked)checked.checked=true;
-      }
-      error.hidden=true;
-      back.hidden=step===0;
-      next.textContent=step===questions.length-1?"See my result":"Next";
-      const selected=choices.querySelector("input:checked");
-      if(selected)selected.focus({preventScroll:true});
-    }
-    function showResult(){
-      const scores={baby:0,grandparent:0,private:0,business:0};
-      const categories=["baby","grandparent","private","business"];
-      if(categories.includes(answers[0]))scores[answers[0]]+=3;
-      if(categories.includes(answers[1]))scores[answers[1]]+=2;
-      if(categories.includes(answers[2]))scores[answers[2]]+=1;
-      const top=Math.max(...Object.values(scores));
-      const leaders=Object.keys(scores).filter(key=>scores[key]===top&&top>0);
-      const selected=leaders.length===1?leaders[0]:"mixed";
-      const result=results[selected];
-      const focus=focusLabels[answers[3]];
-      document.getElementById("quiz-stage").hidden=true;
-      const panel=document.getElementById("quiz-result");
-      panel.innerHTML='<div class="result-card"><p class="eyebrow">'+result.eyebrow+'</p><h2>'+result.title+'</h2><p>'+result.text+'</p>'+(focus?'<div class="result-focus"><strong>A useful next question:</strong> Ask about '+focus+' in your own circumstances.</div>':'')+'<div class="result-actions"><a class="button button-primary" href="'+result.link+'">'+result.linkText+'</a><a class="button button-gold" href="/book/">Book a Conversation</a><button class="button button-quiet" type="button" id="restart-button">Retake the Quiz</button></div></div>';
-      panel.hidden=false;
-      panel.querySelector("h2").focus?.();
-      const restart=document.getElementById("restart-button");
-      restart.addEventListener("click",()=>{
-        answers.length=0;step=0;panel.hidden=true;panel.innerHTML="";document.getElementById("quiz-stage").hidden=false;render();title.focus();
+    const panel=document.getElementById("quiz-panel");
+    const questionScreen=document.getElementById("question-screen");
+    const contactScreen=document.getElementById("contact-screen");
+    const resultScreen=document.getElementById("result-screen");
+    const questionTitle=document.getElementById("question-title");
+    const choiceList=document.getElementById("choice-list");
+    const questionCount=document.getElementById("question-count");
+    const stepLabel=document.getElementById("step-label");
+    const progressLabel=document.getElementById("progress-label");
+    const progressTrack=document.getElementById("progress-track");
+    const progressBar=document.getElementById("progress-bar");
+    const form=document.getElementById("readiness-form");
+    const formStatus=document.getElementById("form-status");
+    const submitButton=document.getElementById("submit-button");
+    let current=0;
+    let busy=false;
+    const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+    function renderQuestion(){
+      const question=questions[current];
+      const percent=(current+1)*20;
+      questionCount.textContent="Question "+(current+1)+" of 5";
+      progressLabel.textContent=percent+"%";
+      progressTrack.setAttribute("aria-valuenow",String(percent));
+      progressBar.style.width=percent+"%";
+      stepLabel.textContent="Step "+(current+1)+" • "+question.step;
+      questionTitle.textContent=question.title;
+      choiceList.innerHTML="";
+      question.options.forEach((option,index)=>{
+        const button=document.createElement("button");
+        button.type="button";
+        button.className="choice";
+        button.setAttribute("role","radio");
+        button.setAttribute("aria-checked","false");
+        button.innerHTML='<span class="choice-indicator" aria-hidden="true"></span><span>'+escapeHtml(option)+'</span>';
+        button.addEventListener("click",()=>{
+          answers[current]=index;
+          choiceList.querySelectorAll(".choice").forEach(item=>item.setAttribute("aria-checked","false"));
+          button.setAttribute("aria-checked","true");
+          window.setTimeout(()=>{
+            if(current<questions.length-1){current++;renderQuestion();}
+            else {questionScreen.hidden=true;contactScreen.hidden=false;document.getElementById("contact-title").focus();panel.scrollIntoView({behavior:"smooth",block:"start"});}
+          },180);
+        });
+        choiceList.appendChild(button);
       });
+      if(Number.isInteger(answers[current]))choiceList.children[answers[current]].setAttribute("aria-checked","true");
+      document.getElementById("back-button").disabled=current===0;
+      document.getElementById("back-button").style.visibility=current===0?"hidden":"visible";
     }
-    next.addEventListener("click",()=>{
-      const selected=choices.querySelector("input[name=answer]:checked");
-      if(!selected){error.hidden=false;return;}
-      answers[step]=selected.value;
-      if(step<questions.length-1){step++;render();title.focus();}
-      else showResult();
+    document.getElementById("start-check").addEventListener("click",()=>{
+      panel.hidden=false;
+      renderQuestion();
+      panel.scrollIntoView({behavior:"smooth",block:"start"});
+      window.setTimeout(()=>questionTitle.focus(),250);
     });
-    back.addEventListener("click",()=>{
-      if(step>0){const current=choices.querySelector("input[name=answer]:checked");if(current)answers[step]=current.value;step--;render();title.focus();}
+    document.getElementById("back-button").addEventListener("click",()=>{
+      if(current>0){current--;renderQuestion();questionTitle.focus();}
     });
-    form.addEventListener("submit",event=>event.preventDefault());
-    render();
+    document.getElementById("back-to-question").addEventListener("click",()=>{
+      contactScreen.hidden=true;questionScreen.hidden=false;current=4;renderQuestion();questionTitle.focus();
+    });
+    document.getElementById("retake-button").addEventListener("click",()=>{
+      answers.length=0;current=0;busy=false;form.reset();formStatus.textContent="";
+      resultScreen.hidden=true;contactScreen.hidden=true;questionScreen.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"start"});renderQuestion();questionTitle.focus();
+    });
+    function snapshotData(){
+      const picks=answers.map((index,questionIndex)=>questions[questionIndex].options[index]);
+      const sections=[
+        ["Primary focus",picks[0]],
+        ["Planning timeline",picks[1]],
+        ["Current setup",picks[2]],
+        ["Potential blind spot",picks[3]],
+        ["Preferred pace",picks[4]]
+      ];
+      const topics=[
+        "Consider reviewing household income, recurring obligations, and existing protections so your family knows where to begin.",
+        "Consider reviewing key people, ownership arrangements, and continuity documents with appropriate business and legal professionals.",
+        "Consider how household plans and business obligations connect, and where the two may overlap or leave gaps.",
+        "Consider how loved ones would locate important records, beneficiary details, and instructions if they needed them."
+      ];
+      const focusIndex=answers[0]===0?0:answers[0]===1?1:answers[0]===2?2:3;
+      const summary=[
+        "Readiness Snapshot — Household Protection & Business Continuity",
+        ...sections.map(([label,value])=>label+": "+value),
+        "Educational discussion topic: "+topics[focusIndex]
+      ].join("\n");
+      return {picks,sections,topic:topics[focusIndex],summary};
+    }
+    function displaySnapshot(){
+      const data=snapshotData();
+      document.getElementById("result-intro").textContent="Your answers highlighted these areas to consider in a future review. This snapshot is a conversation starter, not a readiness score or personal recommendation.";
+      document.getElementById("snapshot-grid").innerHTML=data.sections.map(([label,value])=>'<article class="snapshot-item"><h3>'+escapeHtml(label)+'</h3><p>'+escapeHtml(value)+'</p></article>').join("");
+      document.getElementById("discussion-prompt").innerHTML="<strong>Discussion prompt:</strong> "+escapeHtml(data.topic);
+      contactScreen.hidden=true;questionScreen.hidden=true;resultScreen.hidden=false;
+      resultScreen.scrollIntoView({behavior:"smooth",block:"start"});
+      document.getElementById("result-title").focus();
+    }
+    form.addEventListener("submit",async event=>{
+      event.preventDefault();
+      if(busy)return;
+      busy=true;formStatus.textContent="Sending your Readiness Snapshot request…";
+      submitButton.disabled=true;
+      const originalLabel=submitButton.textContent;
+      submitButton.textContent="Sending…";
+      try{
+        const data=Object.fromEntries(new FormData(form).entries());
+        const snapshot=snapshotData();
+        data.readiness_summary=snapshot.summary;
+        const response=await fetch(form.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)});
+        const responseText=await response.text();
+        let result={};try{result=JSON.parse(responseText)}catch(_){}
+        if(!response.ok||result.success!==true){
+          throw new Error(result.message||(result.body&&result.body.message)||("The form service rejected the request (HTTP "+response.status+")."));
+        }
+        formStatus.textContent="Your details and selected answers were sent to Bridge the Wealth Financial Services. Your snapshot is shown below.";
+        displaySnapshot();
+      }catch(error){
+        const message=error&&error.message?error.message:"Unknown submission error";
+        const detail=/failed to fetch|networkerror|load failed/i.test(message)?"The connection to the form service was unavailable. Please try again.":message;
+        formStatus.textContent="Your information was not sent: "+detail;
+        busy=false;
+        submitButton.disabled=false;
+        submitButton.textContent=originalLabel;
+      }
+    });
   </script>
 </body>
 </html>
